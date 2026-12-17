@@ -1492,7 +1492,7 @@ function renderWork() {
   app.innerHTML = `
     <section class="page">
       <h1>Content design, strategy and systems for digital products.</h1>
-      <p class="lede">Case studies on how I structure information, set content standards and build the tools that help teams apply them.</p>
+      <p class="lede">Case studies on information architecture, content standards and the writing tools I build for teams.</p>
     </section>
 
     <section class="page block">
