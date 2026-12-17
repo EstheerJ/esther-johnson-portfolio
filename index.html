@@ -3,35 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Esther Johnson is a Content Designer and UX Writer creating clear, trustworthy product experiences across different products and solutions.">
+  <meta name="description" content="Esther Johnson is a Content Designer and UX Writer creating clear, trustworthy product experiences across fintech, gaming, and B2C/B2B solutions.">
+  <link rel="canonical" href="https://helloestherjohnson.com/">
   <meta property="og:title" content="Esther Johnson | Content Designer & UX Writer">
   <meta property="og:description" content="Selected work across content design, UX writing, product language systems, and AI-assisted content workflows.">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#fbfbf8">
+  <meta property="og:url" content="https://helloestherjohnson.com/">
+  <meta property="og:image" content="https://helloestherjohnson.com/assets/og-image.png?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://helloestherjohnson.com/assets/og-image.png?v=1">
+  <meta name="theme-color" content="#171718">
   <title>Esther Johnson | Content Designer & UX Writer</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="icon" href="assets/favicon-32.png?v=1" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=78">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#/">Esther Johnson</a>
     <nav class="nav" aria-label="Primary navigation">
-      <a href="#/work">Work</a>
-      <a href="#/ai-practice">AI Practice</a>
-      <a href="#/about">About</a>
-      <a href="assets/esther-johnson-resume.pdf?v=20260723" target="_blank" rel="noreferrer">Resume</a>
-      <a href="mailto:helloestherjohnson@gmail.com">Contact</a>
+      <a href="#/work" data-route="/work">Work</a>
+      <a href="#/about" data-route="/about">About</a>
+      <a class="nav-resume" href="assets/esther-johnson-resume.pdf?v=20260723" target="_blank" rel="noreferrer">Resume <span aria-hidden="true">↗</span></a>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark background">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2.5" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="21.5"/><line x1="2.5" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="21.5" y2="12"/><line x1="5.1" y1="5.1" x2="6.8" y2="6.8"/><line x1="17.2" y1="17.2" x2="18.9" y2="18.9"/><line x1="5.1" y1="18.9" x2="6.8" y2="17.2"/><line x1="17.2" y1="6.8" x2="18.9" y2="5.1"/></g></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.2 14.7A8.4 8.4 0 0 1 9.3 3.8a8.9 8.9 0 1 0 10.9 10.9Z"/></svg>
+      </button>
     </nav>
   </header>
 
   <main id="app" tabindex="-1"></main>
 
   <footer class="footer">
-    <p>Content Designer & UX Writer</p>
-    <a href="mailto:helloestherjohnson@gmail.com">helloestherjohnson@gmail.com</a>
+    <p>&copy; 2026 Esther Johnson</p>
+    <div class="footer-links">
+      <a href="assets/esther-johnson-resume.pdf?v=20260723" target="_blank" rel="noreferrer">Resume</a>
+      <a href="https://www.linkedin.com/in/estherjohnson28/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="mailto:helloestherjohnson@gmail.com">Email</a>
+      <a href="#/" aria-label="Back to top">↗</a>
+    </div>
   </footer>
 
-  <script src="main.js?v=14"></script>
+  <script src="main.js?v=110"></script>
 </body>
 </html>
