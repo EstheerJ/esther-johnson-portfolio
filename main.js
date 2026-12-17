@@ -1491,8 +1491,8 @@ function renderWork() {
   document.title = "Work | Esther Johnson";
   app.innerHTML = `
     <section class="page">
-      <h1>Content design, UX writing, and systems work.</h1>
-      <p class="lede">Case studies across product, content systems, and company websites.</p>
+      <h1>Content design, strategy and systems for digital products.</h1>
+      <p class="lede">Case studies on how I structure information, set content standards and build the tools that help teams apply them.</p>
     </section>
 
     <section class="page block">
