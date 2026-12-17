@@ -1434,7 +1434,7 @@ function renderHome() {
     <section class="page intro">
       <img class="intro-avatar" src="assets/esther-johnson-portrait-2.jpg" alt="Esther Johnson">
       <p class="intro-greeting">Hey! I'm Esther, a content designer and UX writer.</p>
-      <h1 class="intro-title">I design the language behind digital products.</h1>
+      <h1 class="intro-title">I design the language behind digital products</h1>
       <p>I'm a content designer working at the intersection of language, design and technology. I simplify complex experiences, build scalable content systems and explore how AI can shape the way we design and deliver content.</p>
       <p>My work spans consumer and enterprise products, with experience across gaming, fintech and technology.</p>
       <p>Outside of work, you'll find me on a tennis court, out on a run or discovering new music. I also run <a href="https://www.instagram.com/theorphansanctuary" target="_blank" rel="noreferrer">TheOrphanSanctuary</a>, an initiative creating safe spaces for people navigating grief and loss.</p>
@@ -1491,7 +1491,7 @@ function renderWork() {
   document.title = "Work | Esther Johnson";
   app.innerHTML = `
     <section class="page">
-      <h1>Content design, strategy and systems for digital products.</h1>
+      <h1>Content design, strategy and systems for digital products</h1>
       <p class="lede">Case studies on information architecture, content standards and the writing tools I build for teams.</p>
     </section>
 
@@ -1512,7 +1512,7 @@ function renderAbout() {
   app.innerHTML = `
     <section class="page about-hero">
       <p class="kicker">About</p>
-      <h1>${highlightLastWord("I design content that makes products more approachable.")}</h1>
+      <h1>${highlightLastWord("I design content that makes products more approachable")}</h1>
       <p class="lede">I'm Esther Johnson, a Content Designer and UX Writer who helps bridge the gap between users and digital experiences, one word at a time. I work across fintech, gaming, and B2C/B2B product surfaces.</p>
     </section>
 
@@ -1538,7 +1538,7 @@ function renderAbout() {
       ${marker("Outside work")}
       <div class="split outside-split">
         <div class="text-stack">
-          <h2>Life outside<br>work.</h2>
+          <h2>Life outside<br>work</h2>
           <p>I run, play tennis, and I'm rarely without a good playlist.</p>
           <p>I also run <a href="https://www.instagram.com/theorphansanctuary" target="_blank" rel="noreferrer">TheOrphanSanctuary</a>, an NGO creating safe spaces for anyone currently grieving or who has lost a loved one.</p>
         </div>
@@ -1556,7 +1556,7 @@ function renderAIPractice() {
   app.innerHTML = `
     <section class="page">
       <p class="kicker">AI Practice</p>
-      <h1>${highlightLastWord("AI for content design, not content shortcuts.")}</h1>
+      <h1>${highlightLastWord("AI for content design, not content shortcuts")}</h1>
       <p class="lede">I use AI to support content judgment, not replace it. My AI work focuses on helping teams apply UX writing standards, review product language, speed up content operations, and make clearer decisions inside the tools they already use.</p>
       <div class="split section">
         <div>
@@ -1764,7 +1764,7 @@ function renderNotFound() {
   app.innerHTML = `
     <section class="page">
       <p class="kicker">Not found</p>
-      <h1>This page is not available.</h1>
+      <h1>This page is not available</h1>
       <p class="lede">The work may have moved, or the link may be incorrect.</p>
       <a class="button" href="#/">Go home</a>
     </section>
