@@ -447,11 +447,11 @@ const projects = [
             "columns": 1,
             "images": [
               {
-                "src": "assets/xsolla-plugin-framed.jpg",
-                "alt": "The UX Error Messages Validator in Figma, showing approved password messages with buttons to insert or copy them.",
-                "width": 1400,
-                "height": 1180,
-                "caption": "The plugin open in Figma"
+                "src": "assets/xsolla-plugin-framed.jpg?v=2",
+                "alt": "Mockup of a laptop showing a password screen with the UX Error Messages Validator adding an approved message to it.",
+                "width": 1600,
+                "height": 900,
+                "caption": "Mockup of the plugin adding an approved message to a password screen"
               }
             ]
           }
@@ -1026,13 +1026,13 @@ const projects = [
   {
     slug: "xsolla",
     hub: true,
-    thumbnail: "assets/xsolla-home-cover.jpg",
+    thumbnail: "assets/xsolla-home-cover.jpg?v=2",
     title: "Content design at Xsolla",
     company: "Xsolla",
     summary: "I lead content design for multiple Xsolla products: Wallet and Money Account, Xsolla ID, Backpack and Xsolla Super App.",
     items: [
-      { slug: "super-app-backpack", title: "Super App and Backpack", summary: "Creating copy rules for two products and building them into our writing tools.", image: "assets/super-app-backpack-cover.jpg?v=3", tags: ["UX Writing", "Guidelines", "Claude Skills"] },
-      { slug: "xsolla-error-messages", title: "Error message plugin", summary: "Standardising how we write errors across B2B and B2C, from audit to Figma plugin.", image: "assets/xsolla-plugin-cover.jpg", tags: ["Content Systems", "Figma Plugin", "Error Messages"] },
+      { slug: "super-app-backpack", title: "Super App and Backpack", summary: "Creating copy rules for two products and building them into our writing tools.", image: "assets/super-app-backpack-cover.jpg?v=6", tags: ["UX Writing", "Guidelines", "Claude Skills"] },
+      { slug: "xsolla-error-messages", title: "Error message plugin", summary: "Standardising how we write errors across B2B and B2C, from audit to Figma plugin.", image: "assets/xsolla-plugin-cover.jpg?v=2", tags: ["Content Systems", "Figma Plugin", "Error Messages"] },
       { slug: "copy-review-prototype", title: "Copy review prototype", summary: "Comment on copy, tag teammates and apply edits, all inside a prototype.", image: "assets/copy-review-cover.jpg", tags: ["Prototyping", "Design Tools", "Collaboration"] },
       { title: "Tone of voice" }
     ]

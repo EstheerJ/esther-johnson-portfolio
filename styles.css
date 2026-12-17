@@ -635,6 +635,10 @@ h3 {
   font-weight: 700;
 }
 
+.table-wrap + .section-shots {
+  margin-top: 28px;
+}
+
 .table-wrap + p {
   margin-top: 18px;
 }
